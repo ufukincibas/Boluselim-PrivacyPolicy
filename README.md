@@ -1,62 +1,227 @@
-# Boluselim-PrivacyPolicy
-Privacy Policy
+# Bölüşelim Gizlilik Politikası
 
-This privacy policy applies to the Bölüşelim app (hereby referred to as "Application") for mobile devices that was created by fkcreating (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
+[English version](#lets-split-privacy-policy) · [Hesap ve veri silme](HESAP-SILME.md)
 
-Information Collection and Use
+Son güncelleme: 22 Aralık 2026
 
-The Application collects information when you download and use it. This information may include information such as:
+Bu politika, fkcreating tarafından geliştirilen Bölüşelim (Let's Split, `com.boluselim`) uygulamasını kapsar. Sorular ve istekler için: **fkcreating@gmail.com**
 
-Your device's Internet Protocol address (e.g. IP address)
+## Kısaca
 
-The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
+- Uygulamayı hesap açmadan kullanabilirsin. Bu durumda grupların ve harcamaların yalnız telefonunda durur.
+- Hesap açarsan grupların, harcamaların ve profilin internette saklanır; böylece arkadaşlarınla ortak kullanılır.
+- Uygulama para göndermez, bankana bağlanmaz. Ödemeler yalnız kayıt olarak tutulur.
+- Verilerini satmayız.
+- Hesabını uygulamanın içinden ya da e-postayla sildirebilirsin.
 
-The time spent on the Application
+## Hesapsız kullanım
 
-The operating system you use on your mobile device
+Yazdığın adlar, gruplar, harcamalar ve ödemeler telefonunda saklanır, bize gönderilmez. Uygulamayı kaldırırsan ya da verilerini temizlersen silinir. Yedek dosyası, PDF ya da CSV oluşturursan bunların nereye gideceğini sen seçersin.
 
-The Application does not gather precise or approximate information about the location of your mobile device.
+Hesap açmasan da aşağıdaki "Kendiliğinden toplanan teknik bilgiler" bölümü geçerlidir.
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices, and marketing promotions.
+## Hesapla kullanım
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information (such as your Email Address and Username for account management). The information that the Service Provider requests will be retained by them and used as described in this privacy policy.
+| Bilgi | Neden |
+|---|---|
+| E-posta adresi | Giriş, şifre yenileme |
+| Kullanıcı adı ve seçtiğin resim | Arkadaşlarının seni bulması ve tanıması |
+| Google ya da Apple ile girersen o hesabın paylaştığı ad, e-posta ve varsa profil resmi | Giriş, ilk profilin oluşturulması |
+| IBAN (isteğe bağlı) | Arkadaşlarının sana ödeme yapabilmesi |
+| Gruplar, üyeler, harcama adı, tutarı, para birimi ve kuru, tarihi, kategorisi, payları, düzeltme geçmişi, tekrarlayan harcamalar, bütçe ve ödeme kayıtları | Hesabın tutulması |
+| Çark sonuçlarının sayısı | Profilindeki çark karnesi |
+| Hesabın açıldığı tarih ve son kullanım zamanı | Hesabın yönetimi |
+| Uygulama içi bildirimler | Gruptaki değişiklikleri sana göstermek |
 
-Third Party Access
+Şifreni göremeyiz; giriş işlemini Google'ın Firebase Authentication hizmeti yapar.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+### Diğer kullanıcılar neyi görür
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+- Hesabı olan kişiler seni kullanıcı adınla arayıp adını ve resmini görebilir.
+- Grubundaki kişiler profilini açabilir: kullanıcı adın, resmin, **eklediysen IBAN'ın**, çark karnen ve üyelik tarihin.
+- Grubundaki kişiler o grubun üyelerini, harcamalarını, ödemelerini ve bakiyelerini görür.
+- Bir davet bağlantısını açıp katılma isteği gönderirsen, daveti gönderen kişi kullanıcı adını görür. O onaylamadan gruba girmezsin.
+- E-posta adresin uygulamada diğer kullanıcılara gösterilmez.
 
-Google Play Services
+IBAN'ını istediğin zaman Ayarlar'dan silebilirsin. Harcama adlarına sağlık bilgisi ya da kimlik numarası gibi hassas bilgiler yazma.
 
-AdMob
+## Kendiliğinden toplanan teknik bilgiler
 
-Google Analytics for Firebase
+Uygulamadaki hizmetler çalışırken şu bilgileri işler. Bunun için hesap açman gerekmez.
 
-Firebase Crashlytics
+| Hizmet | Ne işler | Neden |
+|---|---|---|
+| Google Analytics for Firebase | Uygulama kurulum kimliği, reklam kimliği, açılış ve ekran görüntüleme gibi kullanım olayları, cihaz bilgisi, yaklaşık konum (ülke ya da şehir düzeyinde) | Kullanımı ölçmek |
+| Firebase Crashlytics | Kurulum kimliği, cihaz modeli, işletim sistemi, uygulama sürümü, hata kaydı | Çökmeleri bulup düzeltmek |
+| Google AdMob | IP adresi, reklam kimliği ve diğer cihaz kimlikleri, reklamla etkileşim, tanılama bilgisi | Reklam göstermek, ölçmek, sahteciliği önlemek |
+| OneSignal | Bildirim adresi (push token), IP adresi, cihaz modeli, işletim sistemi, dil, saat dilimi, ülke, operatör, oturum bilgisi; giriş yaptıysan hesap kimliğin ve bildirimin metni (gönderen adı, tutar, harcama ya da grup adı) | Bildirim göndermek |
+| RevenueCat | Rastgele bir kullanıcı kimliği, "Reklamları Kaldır" satın alma kaydı, IP adresinden ülke | Satın almayı tanımak ve geri yüklemek |
+| Flaticon | Hazır profil resimleri bu siteden yüklenir; site IP adresini görür | Profil resimlerini göstermek |
 
-Opt-Out Rights
+Reklamlar yalnız giriş yapınca görünür ve AdMob'dan yalnız kişiselleştirilmemiş reklam istenir. Android'de reklam kimliğini telefonun Ayarlar bölümünden silebilir ya da sıfırlayabilirsin.
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+Ödemeyi Google Play ya da App Store alır. Kart bilgilerin bize ulaşmaz.
 
-Data Retention Policy
+Uygulama rehberine, kesin (GPS) konumuna ya da mikrofonuna erişmez. Kamera yalnız sen fiş fotoğrafı çekmek istediğinde açılır; galeriden yalnız seçtiğin fotoğraf okunur. **Fiş fotoğrafları yalnız telefonunda durur**, bize ya da gruptakilere gönderilmez. Harcamayı ya da grubu sen silersen fotoğrafı da silinir. Yedek dosyası seçersen yalnız seçtiğin dosyayı okur. Bildirim iznini istediğin zaman kapatabilirsin.
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at fkcreating@gmail.com and they will respond in a reasonable time.
+Davet bağlantısı, GitHub'da duran bir sayfayı açar; GitHub bu sırada IP adresini görür. Bağlantıdaki grup bilgisi GitHub'a gönderilmez.
 
-Children
+## Verileri kimlerle paylaşırız
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13. The Application does not address anyone under the age of 13. In the case the Service Provider discovers that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers.
+Verileri yalnız yukarıdaki hizmet sağlayıcılarla, anlatılan amaçlarla ve yasal olarak zorunluysa yetkili kurumlarla paylaşırız. Sağlayıcıların politikaları:
 
-Security
+- [Google (Firebase, Analytics, AdMob, Google ile giriş)](https://policies.google.com/privacy)
+- [OneSignal](https://onesignal.com/privacy_policy)
+- [RevenueCat](https://www.revenuecat.com/privacy)
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+Bu sağlayıcılar verileri Türkiye dışında, ABD dahil başka ülkelerde işleyebilir.
 
-Changes
+## Verileri neden işleyebiliyoruz
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes by updating this page. Continued use is deemed approval of all changes.
+- **Hizmeti sunmak:** hesap, grup, harcama, bildirim ve satın alma bilgileri.
+- **Meşru menfaat:** güvenlik, hata giderme, kullanım ölçümü ve kişiselleştirilmemiş reklam.
+- **Senin tercihin:** IBAN eklemek ve bildirim izni vermek. İkisini de geri alabilirsin.
 
-This privacy policy is effective as of 2025-12-30
+## Ne kadar saklarız
 
-Contact Us
+- Profil, e-posta ve IBAN: hesabını silene kadar. Google, silinen giriş bilgilerini yedeklerinden en geç 180 günde kaldırır.
+- Gruplar ve harcamalar: grubu kuran kişi grubu silene ya da bize yazıp sildirene kadar.
+- Uygulama içi bildirimler: hesabını silene kadar.
+- Çökme kayıtları: 90 gün.
+- Kullanım ölçümü: kişi düzeyinde en çok 14 ay. Kişiyi göstermeyen toplu raporlar daha uzun kalabilir.
+- Reklam, bildirim ve satın alma sağlayıcıları kendi kayıtlarını kendi politikalarındaki sürelerle saklar.
 
-If you have any questions regarding privacy while using the Application, please contact the Service Provider via email at fkcreating@gmail.com.
+## Hesabını ve verilerini silmek
+
+Uygulamada **Ayarlar > Hesabı Sil** yolunu izle ya da fkcreating@gmail.com adresine yaz. Adımlar, neyin silindiği ve neyin kaldığı: [Hesap ve veri silme](HESAP-SILME.md)
+
+## Güvenlik
+
+Veriler internette şifreli bağlantıyla taşınır ve Google sunucularında şifreli saklanır. Hiçbir sistem tam güvenli değildir. Hesabınla ilgili bir sorundan şüphelenirsen bize yaz.
+
+## Hakların
+
+Verilerine erişmeyi, düzeltilmesini, silinmesini, bir kopyasını ve işlenmesine itiraz etmeyi isteyebilirsin. 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesindeki haklar ve Avrupa'daysan GDPR kapsamındaki haklar da geçerlidir. fkcreating@gmail.com adresine yaz; en geç 30 gün içinde yanıtlarız. Yanıttan memnun kalmazsan Kişisel Verileri Koruma Kurulu'na ya da ülkendeki veri koruma kurumuna başvurabilirsin.
+
+## Çocuklar
+
+Uygulama 13 yaşından küçüklere yönelik değildir ve onlardan bilerek veri toplamayız. Böyle bir hesap görürsen bize yaz, sileriz.
+
+## Değişiklikler
+
+Politika değişirse yeni metni bu sayfada, yeni tarihiyle yayımlarız.
+
+---
+
+# Let's Split Privacy Policy
+
+[Türkçe metin](#bölüşelim-gizlilik-politikası) · [Account and data deletion](HESAP-SILME.md#delete-your-lets-split-account-and-data)
+
+Last updated: 22 December 2026
+
+This policy covers the Let's Split app (Bölüşelim, `com.boluselim`), developed by fkcreating. For questions and requests: **fkcreating@gmail.com**
+
+## In short
+
+- You can use the app without an account. Your groups and expenses then stay on your phone only.
+- If you create an account, your groups, expenses and profile are stored online so you can share them with friends.
+- The app does not send money or connect to your bank. Payments are only recorded.
+- We do not sell your data.
+- You can delete your account in the app or by e-mail.
+
+## Using the app without an account
+
+The names, groups, expenses and payments you enter are stored on your phone and are not sent to us. They are deleted if you uninstall the app or clear its data. If you create a backup file, PDF or CSV, you choose where it goes.
+
+The section "Technical information collected automatically" applies even without an account.
+
+## Using the app with an account
+
+| Information | Why |
+|---|---|
+| E-mail address | Sign-in, password reset |
+| Username and the picture you choose | So friends can find and recognise you |
+| If you sign in with Google or Apple, the name, e-mail and any profile picture that account shares | Sign-in, creating your first profile |
+| IBAN (optional) | So friends can pay you |
+| Groups, members, expense name, amount, currency and exchange rate, date, category, shares, edit history, repeating expenses, budget and payment records | Keeping the accounts |
+| Number of wheel results | The wheel record on your profile |
+| Date the account was created and last used | Managing the account |
+| In-app notifications | Showing you changes in your groups |
+
+We cannot see your password; Google's Firebase Authentication handles sign-in.
+
+### What other users can see
+
+- People with an account can search for your username and see your name and picture.
+- People in your groups can open your profile: username, picture, **your IBAN if you added it**, wheel record and the date you joined.
+- People in a group see its members, expenses, payments and balances.
+- If you open an invite link and ask to join, the person who invited you sees your username. You do not join until they approve.
+- Your e-mail address is not shown to other users in the app.
+
+You can remove your IBAN in Settings at any time. Do not put sensitive information, such as health details or ID numbers, in expense names.
+
+## Technical information collected automatically
+
+The services in the app process the following while it runs. No account is needed for this.
+
+| Service | What it processes | Why |
+|---|---|---|
+| Google Analytics for Firebase | App instance ID, advertising ID, usage events such as opening the app and viewing screens, device information, approximate location (country or city level) | Measuring usage |
+| Firebase Crashlytics | Installation ID, device model, operating system, app version, crash record | Finding and fixing crashes |
+| Google AdMob | IP address, advertising ID and other device identifiers, interaction with ads, diagnostics | Showing and measuring ads, preventing fraud |
+| OneSignal | Push token, IP address, device model, operating system, language, time zone, country, carrier, session information; if you are signed in, your account ID and the notification text (sender name, amount, expense or group name) | Sending notifications |
+| RevenueCat | A random user ID, the "Remove Ads" purchase record, country derived from the IP address | Recognising and restoring your purchase |
+| Flaticon | The ready-made profile pictures are loaded from this site, which sees your IP address | Showing profile pictures |
+
+Ads appear only when you are signed in, and we request only non-personalised ads from AdMob. On Android you can delete or reset your advertising ID in the phone's settings.
+
+Google Play or the App Store takes the payment. Your card details never reach us.
+
+The app does not access your contacts, precise (GPS) location or microphone. The camera opens only when you choose to photograph a receipt, and only the photo you pick is read from your gallery. **Receipt photos stay on your phone** and are not sent to us or to people in your group. If you delete the expense or the group, its photo is deleted too. If you pick a backup file, it reads only that file. You can turn off notification permission at any time.
+
+An invite link opens a page hosted on GitHub, which sees your IP address. The group details in the link are not sent to GitHub.
+
+## Who we share data with
+
+We share data only with the service providers above, for the purposes described, and with authorities where the law requires it. Their policies:
+
+- [Google (Firebase, Analytics, AdMob, Google sign-in)](https://policies.google.com/privacy)
+- [OneSignal](https://onesignal.com/privacy_policy)
+- [RevenueCat](https://www.revenuecat.com/privacy)
+
+These providers may process data outside your country, including in the United States.
+
+## Our grounds for processing data
+
+- **Providing the service:** account, group, expense, notification and purchase information.
+- **Legitimate interests:** security, fixing errors, measuring usage and non-personalised ads.
+- **Your choice:** adding an IBAN and allowing notifications. You can withdraw both.
+
+## How long we keep it
+
+- Profile, e-mail and IBAN: until you delete your account. Google removes deleted sign-in data from its backups within 180 days.
+- Groups and expenses: until the person who created the group deletes it or asks us to.
+- In-app notifications: until you delete your account.
+- Crash records: 90 days.
+- Usage measurement: up to 14 months at user level. Aggregate reports that do not identify anyone may be kept longer.
+- The advertising, notification and purchase providers keep their own records for the periods in their policies.
+
+## Deleting your account and data
+
+In the app, go to **Settings > Delete Account**, or write to fkcreating@gmail.com. For the steps, what is deleted and what is kept, see [Account and data deletion](HESAP-SILME.md#delete-your-lets-split-account-and-data).
+
+## Security
+
+Data travels over encrypted connections and is stored encrypted on Google's servers. No system is completely secure. If you suspect a problem with your account, write to us.
+
+## Your rights
+
+You can ask to access, correct, delete or receive a copy of your data, and object to its processing. Your rights under Article 11 of the Turkish Personal Data Protection Law (KVKK) and, if you are in Europe, under the GDPR also apply. Write to fkcreating@gmail.com; we reply within 30 days. If you are not satisfied, you can complain to the Turkish Personal Data Protection Board or your local data protection authority.
+
+## Children
+
+The app is not intended for children under 13 and we do not knowingly collect their data. If you notice such an account, write to us and we will delete it.
+
+## Changes
+
+If this policy changes, we will publish the new text on this page with a new date.

@@ -2,7 +2,7 @@
 
 [English version](#lets-split-privacy-policy) · [Hesap ve veri silme](HESAP-SILME.md)
 
-Son güncelleme: 22 Aralık 2026
+Son güncelleme: 23 Aralık 2026
 
 Bu politika, fkcreating tarafından geliştirilen Bölüşelim (Let's Split, `com.boluselim`) uygulamasını kapsar. Sorular ve istekler için: **fkcreating@gmail.com**
 
@@ -32,6 +32,8 @@ Hesap açmasan da aşağıdaki "Kendiliğinden toplanan teknik bilgiler" bölüm
 | Çark sonuçlarının sayısı | Profilindeki çark karnesi |
 | Hesabın açıldığı tarih ve son kullanım zamanı | Hesabın yönetimi |
 | Uygulama içi bildirimler | Gruptaki değişiklikleri sana göstermek |
+| Engellediğin kişiler | Seni gruba eklemelerini ve sana bildirim göndermelerini önlemek |
+| Şikâyetlerin: şikâyet edilen kişi, neden, grup ve tarih | Kötüye kullanımı incelemek |
 
 Şifreni göremeyiz; giriş işlemini Google'ın Firebase Authentication hizmeti yapar.
 
@@ -42,6 +44,7 @@ Hesap açmasan da aşağıdaki "Kendiliğinden toplanan teknik bilgiler" bölüm
 - Grubundaki kişiler o grubun üyelerini, harcamalarını, ödemelerini ve bakiyelerini görür.
 - Bir davet bağlantısını açıp katılma isteği gönderirsen, daveti gönderen kişi kullanıcı adını görür. O onaylamadan gruba girmezsin.
 - E-posta adresin uygulamada diğer kullanıcılara gösterilmez.
+- Şikâyet ettiğin kişiye haber verilmez. Engellediğin kişiye de bildirim gitmez.
 
 IBAN'ını istediğin zaman Ayarlar'dan silebilirsin. Harcama adlarına sağlık bilgisi ya da kimlik numarası gibi hassas bilgiler yazma.
 
@@ -86,7 +89,8 @@ Bu sağlayıcılar verileri Türkiye dışında, ABD dahil başka ülkelerde iş
 
 - Profil, e-posta ve IBAN: hesabını silene kadar. Google, silinen giriş bilgilerini yedeklerinden en geç 180 günde kaldırır.
 - Gruplar ve harcamalar: grubu kuran kişi grubu silene ya da bize yazıp sildirene kadar.
-- Uygulama içi bildirimler: hesabını silene kadar.
+- Uygulama içi bildirimler ve engellediğin kişiler: hesabını silene kadar.
+- Şikâyetler: incelemek ve kötüye kullanımı önlemek için gerektiği sürece.
 - Çökme kayıtları: 90 gün.
 - Kullanım ölçümü: kişi düzeyinde en çok 14 ay. Kişiyi göstermeyen toplu raporlar daha uzun kalabilir.
 - Reklam, bildirim ve satın alma sağlayıcıları kendi kayıtlarını kendi politikalarındaki sürelerle saklar.
@@ -117,7 +121,7 @@ Politika değişirse yeni metni bu sayfada, yeni tarihiyle yayımlarız.
 
 [Türkçe metin](#bölüşelim-gizlilik-politikası) · [Account and data deletion](HESAP-SILME.md#delete-your-lets-split-account-and-data)
 
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
 This policy covers the Let's Split app (Bölüşelim, `com.boluselim`), developed by fkcreating. For questions and requests: **fkcreating@gmail.com**
 
@@ -147,6 +151,8 @@ The section "Technical information collected automatically" applies even without
 | Number of wheel results | The wheel record on your profile |
 | Date the account was created and last used | Managing the account |
 | In-app notifications | Showing you changes in your groups |
+| People you block | Preventing them from adding you to groups or sending you notifications |
+| Your reports: the person reported, reason, group and date | Reviewing misuse |
 
 We cannot see your password; Google's Firebase Authentication handles sign-in.
 
@@ -157,6 +163,7 @@ We cannot see your password; Google's Firebase Authentication handles sign-in.
 - People in a group see its members, expenses, payments and balances.
 - If you open an invite link and ask to join, the person who invited you sees your username. You do not join until they approve.
 - Your e-mail address is not shown to other users in the app.
+- A person you report is not told. A person you block gets no notification about it.
 
 You can remove your IBAN in Settings at any time. Do not put sensitive information, such as health details or ID numbers, in expense names.
 
@@ -201,7 +208,8 @@ These providers may process data outside your country, including in the United S
 
 - Profile, e-mail and IBAN: until you delete your account. Google removes deleted sign-in data from its backups within 180 days.
 - Groups and expenses: until the person who created the group deletes it or asks us to.
-- In-app notifications: until you delete your account.
+- In-app notifications and people you block: until you delete your account.
+- Reports: as long as needed to review them and prevent misuse.
 - Crash records: 90 days.
 - Usage measurement: up to 14 months at user level. Aggregate reports that do not identify anyone may be kept longer.
 - The advertising, notification and purchase providers keep their own records for the periods in their policies.

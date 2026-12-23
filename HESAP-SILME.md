@@ -29,7 +29,8 @@ Hesabını kapatmadan yalnız bazı verilerinin silinmesini de aynı adresten is
 | Gruplarda kayıtlı kullanıcı adın ve resmin | Üye listesinden kaldırılır, "Silinen Kullanıcı" görünür | Kaldırılır |
 | Eklediğin harcamalarda ve başkalarına giden bildirimlerde yazan kullanıcı adın | Kalır | Kaldırılır |
 | İçinde yalnız senin olduğun gruplar | Kayıtlarıyla birlikte silinir | Silinir |
-| Uygulama içi bildirimlerin | Silinir | Silinir |
+| Uygulama içi bildirimlerin ve engellediğin kişiler | Silinir | Silinir |
+| Yaptığın şikâyetler | Kötüye kullanımı incelemek için kalır | Adın ve kimliğin kaldırılır |
 | OneSignal'daki bildirim kaydın | Kalır | Silinir |
 | Ortak gruplardaki harcama ve ödeme kayıtları | Kalır, çünkü diğer üyelerin hesabı bunlara bağlıdır | Adın olmadan kalır |
 | Telefonundaki hesapsız gruplar | Telefonunda kalır; uygulamayı kaldırınca silinir | Bizde yoktur |
@@ -71,7 +72,8 @@ You can also ask us at the same address to delete only some of your data and kee
 | Your username and picture stored in groups | Removed from the member list; the app shows "Deleted User" | Removed |
 | Your username on expenses you added and in notifications sent to others | Kept | Removed |
 | Groups with only you in them | Deleted with their records | Deleted |
-| Your in-app notifications | Deleted | Deleted |
+| Your in-app notifications and the people you blocked | Deleted | Deleted |
+| Reports you made | Kept to review misuse | Your name and ID are removed |
 | Your notification record at OneSignal | Kept | Deleted |
 | Expense and payment records in shared groups | Kept, because other members' accounts depend on them | Kept without your name |
 | Groups on your phone made without an account | Stay on your phone; deleted when you uninstall the app | We do not have them |
